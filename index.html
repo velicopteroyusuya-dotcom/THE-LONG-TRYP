@@ -436,7 +436,7 @@ h1 { font-family: var(--display); font-weight: 700; font-size: clamp(52px, 16vw,
   })();
 
   /* ---------- regiões: a paisagem muda a cada 8 a 10 km, em ordem aleatória ---------- */
-  var ONLINE_DB = 'https://estrada-9695b-default-rtdb.firebaseio.com';   // endereço do Firebase Realtime Database (ligado quando o servidor for criado)
+  var ONLINE_DB = '';   // endereço do Firebase Realtime Database (ligado quando o servidor for criado)
   var RACE_M = 15000, HIT_MAX = 5, HIT_PEN = 5000, GO_DELAY = 8000, PEND_KEY = 'estrada-aberta-sala', PENDING = null;
   try { PENDING = JSON.parse(localStorage.getItem(PEND_KEY)); localStorage.removeItem(PEND_KEY); } catch (e) { PENDING = null; }
   if (!(PENDING && PENDING.seed >= 0 && PENDING.seed < 1000 && /^[A-Z0-9]{5}$/.test(PENDING.code) && (PENDING.role === 'h' || PENDING.role === 'g') && Date.now() - PENDING.t < 120000)) PENDING = null;
